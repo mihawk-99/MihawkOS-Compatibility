@@ -36,10 +36,10 @@
   "620": {
    "name": "Portal 2",
    "header": "faffc0f560786e2f05104a8d2fac837c6969bf13",
-   "reviews": 394590,
+   "reviews": 395296,
    "ram": 2,
    "ramMinimum": true,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "6020": {
    "name": "STAR WARS™ Jedi Knight - Jedi Academy™",
@@ -108,10 +108,10 @@
   "22380": {
    "name": "Fallout: New Vegas",
    "header": "",
-   "reviews": 214390,
+   "reviews": 214606,
    "ram": 2,
    "ramMinimum": true,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "33320": {
    "name": "Prince of Persia: The Forgotten Sands™",
@@ -148,10 +148,10 @@
   "40990": {
    "name": "Mafia",
    "header": "",
-   "reviews": 9010,
+   "reviews": 9022,
    "ram": 2,
    "ramMinimum": true,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "42640": {
    "name": "Blur",
@@ -172,10 +172,10 @@
   "72850": {
    "name": "The Elder Scrolls V: Skyrim",
    "header": "",
-   "reviews": 180976,
+   "reviews": 180970,
    "ram": 4,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "108600": {
    "name": "Project Zomboid",
@@ -204,26 +204,26 @@
   "202970": {
    "name": "Call of Duty®: Black Ops II",
    "header": "",
-   "reviews": 23519,
+   "reviews": 23540,
    "ram": 2,
    "ramMinimum": true,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "203160": {
    "name": "Tomb Raider Game of the Year",
    "header": "",
-   "reviews": 177126,
+   "reviews": 177610,
    "ram": 4,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "204030": {
    "name": "Fable - The Lost Chapters",
    "header": "",
-   "reviews": 7536,
+   "reviews": 7542,
    "ram": 0.3,
    "ramMinimum": true,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "204100": {
    "name": "Max Payne 3",
@@ -284,10 +284,10 @@
   "220240": {
    "name": "Far Cry 3",
    "header": "3848aafeb6e5cff40cbf6210c34413f3034150da",
-   "reviews": 125906,
+   "reviews": 126151,
    "ram": 4,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "223470": {
    "name": "POSTAL 2",
@@ -316,26 +316,26 @@
   "227300": {
    "name": "Euro Truck Simulator 2",
    "header": "9a81dc3126c56637297b654f9dcac057cfd79b77",
-   "reviews": 802756,
+   "reviews": 804111,
    "ram": 12,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "234080": {
    "name": "Castlevania: Lords of Shadow – Ultimate Edition",
    "header": "",
-   "reviews": 8196,
+   "reviews": 8214,
    "ram": 2,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "235460": {
    "name": "METAL GEAR RISING: REVENGEANCE",
    "header": "",
-   "reviews": 69590,
+   "reviews": 69608,
    "ram": 4,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "235600": {
    "name": "Tom Clancy’s Splinter Cell Blacklist",
@@ -364,18 +364,18 @@
   "244210": {
    "name": "Assetto Corsa",
    "header": "",
-   "reviews": 138978,
+   "reviews": 139271,
    "ram": 6,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "251570": {
    "name": "7 Days to Die",
    "header": "",
-   "reviews": 282894,
+   "reviews": 283068,
    "ram": 12,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "254700": {
    "name": "Resident Evil 4 (2005)",
@@ -396,18 +396,18 @@
   "265550": {
    "name": "Dead Rising 3 Apocalypse Edition",
    "header": "",
-   "reviews": 14027,
+   "reviews": 14045,
    "ram": 8,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "291550": {
    "name": "Brawlhalla",
    "header": "f6dd1b0a6a2b6e161604b36788276b18d36909cf",
-   "reviews": 2888,
+   "reviews": 2889,
    "ram": 4,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "292030": {
    "name": "The Witcher 3: Wild Hunt — Remastered",
@@ -444,10 +444,10 @@
   "338930": {
    "name": "TRANSFORMERS: Devastation",
    "header": "",
-   "reviews": 1008,
+   "reviews": 1009,
    "ram": 2,
    "ramMinimum": true,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "339230": {
    "name": "ZOMBI",
@@ -484,10 +484,10 @@
   "367520": {
    "name": "Hollow Knight",
    "header": "3c3489495136b26b34f8a9543c7f5645b99d388c",
-   "reviews": 515654,
+   "reviews": 517734,
    "ram": 8,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "371970": {
    "name": "Barony",
@@ -555,27 +555,27 @@
   },
   "409710": {
    "name": "BioShock: Legacy Edition",
-   "header": "",
-   "reviews": 54616,
+   "header": "f330b35e6e789bd0a5388e6819bc3ce276462a79",
+   "reviews": 55145,
    "ram": 8,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "409720": {
    "name": "BioShock 2: Legacy Edition",
-   "header": "",
-   "reviews": 25175,
+   "header": "cdab03cc585729778cf857139e5534bf1d57b94d",
+   "reviews": 25386,
    "ram": 8,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "413150": {
    "name": "Stardew Valley",
    "header": "",
-   "reviews": 912685,
+   "reviews": 914673,
    "ram": 2,
    "ramMinimum": true,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "429050": {
    "name": "Feed and Grow: Fish",
@@ -604,26 +604,26 @@
   "490110": {
    "name": "The Precinct",
    "header": "",
-   "reviews": 8185,
+   "reviews": 8199,
    "ram": 16,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "498240": {
    "name": "Batman - The Telltale Series",
    "header": "",
-   "reviews": 15301,
+   "reviews": 15334,
    "ram": 3,
    "ramMinimum": true,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "504230": {
    "name": "Celeste",
    "header": "",
-   "reviews": 136042,
+   "reviews": 136381,
    "ram": 2,
    "ramMinimum": true,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "521890": {
    "name": "Hello Neighbor",
@@ -660,10 +660,10 @@
   "570940": {
    "name": "DARK SOULS™: REMASTERED",
    "header": "",
-   "reviews": 104129,
+   "reviews": 104331,
    "ram": 8,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "577940": {
    "name": "Killer Instinct",
@@ -676,10 +676,10 @@
   "579950": {
    "name": "Marvel's Guardians of the Galaxy: The Telltale Series",
    "header": "",
-   "reviews": 1551,
+   "reviews": 1552,
    "ram": 3,
    "ramMinimum": true,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "586140": {
    "name": "BlazBlue Centralfiction",
@@ -812,10 +812,10 @@
   "858710": {
    "name": "Gravity Circuit",
    "header": "",
-   "reviews": 3087,
+   "reviews": 3091,
    "ram": 2,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "881100": {
    "name": "Noita",
@@ -860,10 +860,10 @@
   "952060": {
    "name": "Resident Evil 3",
    "header": "",
-   "reviews": 93508,
+   "reviews": 93769,
    "ram": 8,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "986130": {
    "name": "Shadows of Doubt",
@@ -892,10 +892,10 @@
   "1030300": {
    "name": "Hollow Knight: Silksong",
    "header": "825cc71ed73a41c2c172be2ed8c4d970838a4720",
-   "reviews": 413075,
+   "reviews": 415614,
    "ram": 8,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "1118520": {
    "name": "Paralives",
@@ -924,10 +924,10 @@
   "1167630": {
    "name": "Teardown",
    "header": "38bac946654a2cc775607518fb5c8e4e0a0f9a87",
-   "reviews": 130475,
+   "reviews": 130802,
    "ram": 8,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "1179080": {
    "name": "FAITH: The Unholy Trinity",
@@ -956,10 +956,10 @@
   "1229490": {
    "name": "ULTRAKILL",
    "header": "",
-   "reviews": 223435,
+   "reviews": 224292,
    "ram": 8,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "1260520": {
    "name": "Patrick's Parabox",
@@ -972,10 +972,10 @@
   "1262560": {
    "name": "Need for Speed™ Most Wanted",
    "header": "",
-   "reviews": 26017,
+   "reviews": 26099,
    "ram": 4,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "1262580": {
    "name": "Need for Speed™ Payback",
@@ -1039,7 +1039,7 @@
    "reviews": null,
    "ram": 16,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "1451940": {
    "name": "NEEDY STREAMER OVERLOAD",
@@ -1068,10 +1068,10 @@
   "1478500": {
    "name": "Big Walk",
    "header": "62eeee1507dbac905e128a62f2ce690550238db0",
-   "reviews": 58989,
+   "reviews": 59639,
    "ram": 16,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "1491410": {
    "name": "Eternal Strands",
@@ -1084,10 +1084,10 @@
   "1663850": {
    "name": "REPLACED",
    "header": "9079d7a26c8720ed0616f1bd7f912ccc22a535d4",
-   "reviews": 11426,
+   "reviews": 11538,
    "ram": 16,
    "ramMinimum": true,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "1671210": {
    "name": "DELTARUNE",
@@ -1119,15 +1119,15 @@
    "reviews": null,
    "ram": null,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "1693980": {
    "name": "Dead Space",
    "header": "",
-   "reviews": 66186,
+   "reviews": 66536,
    "ram": 16,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "1721470": {
    "name": "Poppy Playtime",
@@ -1375,7 +1375,7 @@
    "reviews": null,
    "ram": 0.5,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "2475490": {
    "name": "Mouthwashing",
@@ -1388,10 +1388,10 @@
   "2492670": {
    "name": "METAL GEAR SOLID 4: Guns of the Patriots - Master Collection Version",
    "header": "458033bb7aad4e6b8a61af0f7798d23db2683864",
-   "reviews": 3490,
+   "reviews": 3519,
    "ram": 16,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "2499520": {
    "name": "Be My Horde",
@@ -1404,18 +1404,18 @@
   "2499860": {
    "name": "DRAGON QUEST VII Reimagined",
    "header": "ea0c655407c078a8994b7e91256c79d90169133a",
-   "reviews": 2354,
+   "reviews": 2368,
    "ram": 16,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "2521380": {
    "name": "Legacy of Kain™ Soul Reaver 1&2 Remastered",
    "header": "",
-   "reviews": 3114,
+   "reviews": 3132,
    "ram": 16,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "2552430": {
    "name": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-",
@@ -1452,10 +1452,10 @@
   "2833580": {
    "name": "BRAVELY DEFAULT FLYING FAIRY HD Remaster",
    "header": "560d12106258dde9bc4ac258cbe8e71d540eb8f5",
-   "reviews": 964,
+   "reviews": 976,
    "ram": 8,
    "ramMinimum": true,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "2908480": {
    "name": "Gladio Mori Demo",
@@ -1468,10 +1468,10 @@
   "2950790": {
    "name": "IRON NEST: Heavy Turret Simulator",
    "header": "e6c9e990560078611472e5dab98e79a405ed33f4",
-   "reviews": 18036,
+   "reviews": 18190,
    "ram": 8,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "3010850": {
    "name": "Gears of War: E-Day",
@@ -1500,18 +1500,18 @@
   "3081840": {
    "name": "Chrono Gear: Warden of Time",
    "header": "b98eec081f9c4a6c1a8c89ea677a806204230711",
-   "reviews": 979,
+   "reviews": 980,
    "ram": 8,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "3090810": {
    "name": "Truckful",
    "header": "84527335c4107d4ad2e459e97f0af3b0343ffbc2",
-   "reviews": 267,
+   "reviews": 273,
    "ram": 8,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "3105440": {
    "name": "Heroes of Might and Magic: Olden Era",
@@ -1604,18 +1604,18 @@
   "3469230": {
    "name": "Baki Hanma: Blood Arena",
    "header": "",
-   "reviews": 142,
+   "reviews": 144,
    "ram": 3,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "3527290": {
    "name": "PEAK",
    "header": "31bac6b2eccf09b368f5e95ce510bae2baf3cfcd",
-   "reviews": 322518,
+   "reviews": 323491,
    "ram": 16,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "3527760": {
    "name": "RoboCop: Rogue City - Unfinished Business",
@@ -1652,10 +1652,10 @@
   "3747730": {
    "name": "Legacy of Kain: Defiance Remastered",
    "header": "f0b68c0f6aa4adba527cf5635cf08d58464f9dcc",
-   "reviews": 802,
+   "reviews": 807,
    "ram": 16,
    "ramMinimum": false,
-   "checked": "2026-12-23"
+   "checked": "2026-12-30"
   },
   "3756010": {
    "name": "SUPER BOMBERMAN COLLECTION",
